@@ -1,0 +1,5 @@
+# Bundle layer of @xiaozou-wine/mention-tooltip: one row with nothing to
+# configure — the browser half needs no Host service and no stored setting.
+- insert:
+    - id: mention-tooltip
+      name: '@xiaozou-wine/mention-tooltip'
