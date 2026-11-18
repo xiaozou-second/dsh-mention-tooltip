@@ -22,19 +22,22 @@ text appears on that row's own line, just past the ellipsis.
 
 ## Install
 
-In DeepSeek Harness, open **Plugins**, choose **Add plugin**, and enter:
+Link a checkout into the profile; the bundle adds its own row and needs no
+configuration:
 
-```
-@xiaozou-wine/mention-tooltip
+```bash
+dsh plugin --profile web add link:/path/to/dsh-mention-tooltip
 ```
 
-The bundle installs its own row and needs no configuration. To run a checkout
-instead, add that row by hand:
+Or place the row by hand in the profile's `cordis.patch.yml`:
 
 ```yaml
 - id: mention-tooltip
   name: '@xiaozou-wine/mention-tooltip'
 ```
+
+Once the bundle is published, **Plugins → Add plugin** accepts
+`@xiaozou-wine/mention-tooltip` on its own.
 
 ## How it decides
 
