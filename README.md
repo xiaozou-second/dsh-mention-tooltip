@@ -22,22 +22,24 @@ text appears on that row's own line, just past the ellipsis.
 
 ## Install
 
-Link a checkout into the profile; the bundle adds its own row and needs no
-configuration:
+The package is published as **`@xiaozou-wine/mention-tooltip`**.
+
+From the Web GUI: **Plugins → Add plugin**, enter
+`@xiaozou-wine/mention-tooltip`, then enable the plugin.
+
+From a terminal:
 
 ```bash
-dsh plugin --profile web add link:/path/to/dsh-mention-tooltip
+dsh plugin --profile web add @xiaozou-wine/mention-tooltip
 ```
 
-Or place the row by hand in the profile's `cordis.patch.yml`:
+The bundle adds its own row and needs no configuration. To place the row by
+hand in the profile's `cordis.patch.yml`:
 
 ```yaml
 - id: mention-tooltip
   name: '@xiaozou-wine/mention-tooltip'
 ```
-
-Once the bundle is published, **Plugins → Add plugin** accepts
-`@xiaozou-wine/mention-tooltip` on its own.
 
 ## How it decides
 
